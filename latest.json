@@ -1,0 +1,9 @@
+{
+  "packageName": "cn.yuhang.orbit",
+  "versionCode": 3,
+  "versionName": "1.2",
+  "notes": "支持免登录检查更新、下载与安装包校验。",
+  "sha256": "4cc436b818224889eda287e2122e3a2644537dbd8737a0d83ed5960763ce8b65",
+  "bytes": 7082911,
+  "parts": 16
+}
