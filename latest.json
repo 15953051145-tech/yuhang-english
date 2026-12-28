@@ -1,9 +1,9 @@
 {
   "packageName": "cn.yuhang.orbit",
-  "versionCode": 3,
-  "versionName": "1.2",
-  "notes": "支持免登录检查更新、下载与安装包校验。",
-  "sha256": "4cc436b818224889eda287e2122e3a2644537dbd8737a0d83ed5960763ce8b65",
-  "bytes": 7082911,
-  "parts": 16
+  "versionCode": 4,
+  "versionName": "1.3",
+  "notes": "每天 20 个新词，90 课共 1,800 词。支持英汉连读和字母拼读，复习另算。保留原有词卡、收藏与历史，旧错题可查看，新版课程完成进度单独统计。",
+  "sha256": "156fe8da92c17f6db2affc314df3e86935f0f2d94ac4371c242d2f5cf464c934",
+  "bytes": 42918877,
+  "parts": 60
 }
