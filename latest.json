@@ -1,9 +1,9 @@
 {
   "packageName": "cn.yuhang.orbit",
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "第 002 课新增 GitHub 仓库首页常用英语，含 20 个词和短语、界面阅读及整课连播。原第 002 至 090 课顺延一天，保留学习记录。",
-  "sha256": "b310f3b5824b30fd9133c18d1fb17f5f7bd00ab07342b79c710186bcca9bea39",
-  "bytes": 43815901,
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "新增离线学习内容增量更新：后续新增或修改的单词、语音、阅读及练习等按需下载，保留历史学习记录。更新任务可后台调度，网络恢复后续传。首次升级需下载完整应用，仍由你确认安装。",
+  "sha256": "ed799800cfe79bcfc271544dda3a9a4074e81e8ed000c3cba64152da8d3aa88d",
+  "bytes": 43836444,
   "parts": 61
 }
